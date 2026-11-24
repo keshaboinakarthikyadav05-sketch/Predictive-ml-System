@@ -1,0 +1,5 @@
+.vercel
+venv/
+__pycache__/
+*.py[cod]
+data/loan_data.csv

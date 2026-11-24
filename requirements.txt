@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+jupyter
+fastapi
+uvicorn
+streamlit
+mlflow
+fastapi
+pydantic
+scikit-learn==1.9.1
