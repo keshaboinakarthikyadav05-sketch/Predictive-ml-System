@@ -99,18 +99,20 @@ if submitted:
 
             st.subheader("Prediction Results")
 
-        if prediction == 0:
-            st.success("Predicted Class: 0")
-        else:
-            st.warning("Predicted Class: 1")
+            if prediction == 0:
+                st.success("Predicted Class: 0")
+            else:
+                st.warning("Predicted Class: 1")
 
-        st.metric("Class 1 Probability", f"{probability * 100:.2f}%")
-        st.progress(probability)
+            st.metric("Class 1 Probability", f"{probability * 100:.2f}%")
+            st.progress(probability)
 
-        st.caption(
-            "This model predicts the dataset's target class. "
-            "It does not make an actual loan approval decision."
+            st.caption(
+                "This model predicts the dataset's target class. "
+                "It does not make an actual loan approval decision."
             )
+        else:
+            st.error(f"API returned status {response.status_code}: {response.text}")
 
     except requests.exceptions.RequestException as error:
         st.error(f"Could not connect to FastAPI: {error}")

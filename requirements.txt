@@ -2,14 +2,12 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
+scikit-learn==1.9.1
 xgboost
 joblib
 jupyter
 fastapi
 uvicorn
-streamlit
-mlflow
-fastapi
 pydantic
-scikit-learn==1.9.1
+streamlit
+requests
